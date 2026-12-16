@@ -599,7 +599,7 @@ textarea.a-in{height:auto;min-height:120px;padding:10px;resize:vertical;line-hei
 .garland .tw{animation:tw 2.4s ease-in-out infinite}
 @keyframes tw{50%{opacity:.2}}
 [data-fx="off"] .garland .tw{animation:none}
-.fx{display:none;position:fixed;inset:0;z-index:35;opacity:.75;pointer-events:none;overflow:hidden}
+.fx{display:none;position:fixed;inset:0;z-index:35;opacity:.35;pointer-events:none;overflow:hidden}
 [data-fx="on"] .fx:not(:empty){display:block}
 .fx i{position:absolute;left:0;right:0;top:calc(var(--s) * -1);height:calc(100% + var(--s));background-image:var(--t);background-size:var(--s) var(--s);animation:fxfall var(--d) linear infinite;will-change:transform}
 @keyframes fxfall{to{transform:translate3d(0,var(--s),0)}}
@@ -814,12 +814,11 @@ button:active:not(:disabled),.outline:active,.checkout:active{transform:scale(.9
 <linearGradient id="aDarkG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2E2E2E"/><stop offset="1" stop-color="#0A0A0A"/></linearGradient>
 <linearGradient id="aY2kBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22163A"/><stop offset="1" stop-color="#0D0A12"/></linearGradient>
 <linearGradient id="aChrome" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".3" stop-color="#A1A1AA"/><stop offset=".5" stop-color="#F4F4F5"/><stop offset=".72" stop-color="#71717A"/><stop offset="1" stop-color="#D4D4D8"/></linearGradient>
-<linearGradient id="aWaBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F1EA"/><stop offset="1" stop-color="#E3DACA"/></linearGradient>
+<linearGradient id="gSh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".32" stop-color="#fff" stop-opacity="0"/><stop offset=".68" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></linearGradient><linearGradient id="gTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".12"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient><linearGradient id="aWaBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F1EA"/><stop offset="1" stop-color="#E3DACA"/></linearGradient>
 <linearGradient id="aLinen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBF8F1"/><stop offset="1" stop-color="#D8CBB2"/></linearGradient>
 <pattern id="aGrid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#A855F7" stroke-opacity=".22" stroke-width=".5"/></pattern>
 <filter id="aBlur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
 </defs></svg>
-<div class="preview-note">商品圖片為示意，部分商品價格公布中</div>
 <div class="notice" id="notice">超商取貨或宅配到府</div>
 
 <header>
@@ -1066,7 +1065,7 @@ button:active:not(:disabled),.outline:active,.checkout:active{transform:scale(.9
       <div><h3>會員中心</h3><ul><li><a href="#login">登入 / 註冊</a></li><li><a href="#orders">訂單查詢</a></li><li><a href="#addresses">收件資料</a></li><li><a href="#favorites">收藏清單</a></li></ul></div>
       <div><h3>關於 AURA</h3><ul><li><a href="#about">品牌故事</a></li><li id="igItem" hidden><a id="igLink" href="#" rel="noopener" target="_blank">Instagram</a></li><li><a href="#contact">聯絡我們</a></li></ul></div>
     </div>
-    <div class="copy" id="footContact"></div><div class="copy">© AURA STREETWEAR</div>
+    <div class="copy" id="footContact"></div><div class="copy">預覽版：商品圖片為示意，價格為範例</div><div class="copy">© AURA STREETWEAR</div>
   </div>
 </footer>
 
@@ -1261,7 +1260,7 @@ button:active:not(:disabled),.outline:active,.checkout:active{transform:scale(.9
 <div class="fx" id="fx" aria-hidden="true"></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script type="application/json" id="aura-state">{"v":1,"theme":"xmas","hero":{"eyebrow":"聖誕送禮","title":"Gift","em":"Season","sub":"送禮指南上線，三種風格都幫你挑好了。","notice":"聖誕送禮，[日期] 前下單保證到貨，滿 NT$ [金額] 送賀卡"},"layout":{"order":["hero","perks","new","categories","story"],"hidden":{},"zones":{"dark":true,"y2k":true,"minimal":true}},"products":[{"id":"t1","name":"測試外套","cat":"外套","zone":"minimal","price":1280,"isNew":true,"on":true,"sizes":["S","M","L"],"colors":["黑","白"],"desc":"這是測試商品"},{"id":"n1","name":"重磅落肩 Logo T-shirt","cat":"上衣","zone":"dark","price":null,"isNew":true,"on":true},{"id":"n2","name":"金屬感短版夾克","cat":"外套","zone":"y2k","price":null,"isNew":true,"on":true},{"id":"n3","name":"亞麻寬版襯衫","cat":"上衣","zone":"minimal","price":null,"isNew":true,"on":true},{"id":"n4","name":"工裝多口袋長褲","cat":"下身","zone":"dark","price":null,"isNew":true,"on":true},{"id":"n5","name":"銀色漆面斜背包","cat":"配件","zone":"y2k","price":null,"isNew":true,"on":true},{"id":"n6","name":"棉麻九分寬褲","cat":"下身","zone":"minimal","price":null,"isNew":true,"on":true},{"id":"n7","name":"立領羊毛大衣","cat":"外套","zone":"dark","price":null,"isNew":true,"on":true},{"id":"n8","name":"帆布托特包","cat":"配件","zone":"minimal","price":null,"isNew":true,"on":true},{"id":"d1","name":"極簡剪裁西裝外套","cat":"外套","zone":"dark","price":null,"isNew":false,"on":true},{"id":"d2","name":"絲光棉黑色襯衫","cat":"上衣","zone":"dark","price":null,"isNew":false,"on":true},{"id":"d3","name":"皮革切爾西靴","cat":"鞋履","zone":"dark","price":null,"isNew":false,"on":true},{"id":"d4","name":"高腰直筒西裝褲","cat":"下身","zone":"dark","price":null,"isNew":false,"on":true},{"id":"d5","name":"雙排扣長版大衣","cat":"外套","zone":"dark","price":null,"isNew":false,"on":true},{"id":"d6","name":"皮革方形手提包","cat":"配件","zone":"dark","price":null,"isNew":false,"on":true},{"id":"y1","name":"鏡面銀短版背心","cat":"上衣","zone":"y2k","price":null,"isNew":false,"on":true},{"id":"y2","name":"紫色鏡片墨鏡","cat":"配件","zone":"y2k","price":null,"isNew":false,"on":true},{"id":"y3","name":"尼龍降落傘長褲","cat":"下身","zone":"y2k","price":null,"isNew":false,"on":true},{"id":"y4","name":"金屬扣厚底鞋","cat":"鞋履","zone":"y2k","price":null,"isNew":false,"on":true},{"id":"y5","name":"漆皮飛行外套","cat":"外套","zone":"y2k","price":null,"isNew":false,"on":true},{"id":"y6","name":"鏈條金屬腰包","cat":"配件","zone":"y2k","price":null,"isNew":false,"on":true},{"id":"m1","name":"羊毛混紡針織衫","cat":"上衣","zone":"minimal","price":null,"isNew":false,"on":true},{"id":"m2","name":"燕麥色寬版長褲","cat":"下身","zone":"minimal","price":null,"isNew":false,"on":true},{"id":"m3","name":"手作陶瓷馬克杯","cat":"生活","zone":"minimal","price":null,"isNew":false,"on":true},{"id":"m4","name":"亞麻開襟外套","cat":"外套","zone":"minimal","price":null,"isNew":false,"on":true},{"id":"m5","name":"帆布懶人鞋","cat":"鞋履","zone":"minimal","price":null,"isNew":false,"on":true},{"id":"m6","name":"麻質束口袋","cat":"配件","zone":"minimal","price":null,"isNew":false,"on":true}]}</script>
+<script type="application/json" id="aura-state">{"v":1,"theme":"xmas","hero":{"eyebrow":"聖誕送禮","title":"Gift","em":"Season","sub":"送禮指南上線，三種風格都幫你挑好了。","notice":"聖誕送禮，[日期] 前下單保證到貨，滿 NT$ [金額] 送賀卡"},"layout":{"order":["hero","perks","new","categories","story"],"hidden":{},"zones":{"dark":true,"y2k":true,"minimal":true}},"products":[{"id":"t1","name":"測試外套","cat":"外套","zone":"minimal","price":1280,"isNew":true,"on":true,"sizes":["S","M","L"],"colors":["黑","白"],"desc":"這是測試商品"},{"id":"n1","name":"重磅落肩 Logo T-shirt","cat":"上衣","zone":"dark","price":890,"isNew":true,"on":true},{"id":"n2","name":"金屬感短版夾克","cat":"外套","zone":"y2k","price":2680,"isNew":true,"on":true,"sale":2280},{"id":"n3","name":"亞麻寬版襯衫","cat":"上衣","zone":"minimal","price":1480,"isNew":true,"on":true},{"id":"n4","name":"工裝多口袋長褲","cat":"下身","zone":"dark","price":1680,"isNew":true,"on":true},{"id":"n5","name":"銀色漆面斜背包","cat":"配件","zone":"y2k","price":1280,"isNew":true,"on":true},{"id":"n6","name":"棉麻九分寬褲","cat":"下身","zone":"minimal","price":1380,"isNew":true,"on":true},{"id":"n7","name":"立領羊毛大衣","cat":"外套","zone":"dark","price":4980,"isNew":true,"on":true},{"id":"n8","name":"帆布托特包","cat":"配件","zone":"minimal","price":680,"isNew":true,"on":true},{"id":"d1","name":"極簡剪裁西裝外套","cat":"外套","zone":"dark","price":3680,"isNew":false,"on":true},{"id":"d2","name":"絲光棉黑色襯衫","cat":"上衣","zone":"dark","price":1580,"isNew":false,"on":true},{"id":"d3","name":"皮革切爾西靴","cat":"鞋履","zone":"dark","price":3280,"isNew":false,"on":true},{"id":"d4","name":"高腰直筒西裝褲","cat":"下身","zone":"dark","price":1780,"isNew":false,"on":true},{"id":"d5","name":"雙排扣長版大衣","cat":"外套","zone":"dark","price":5280,"isNew":false,"on":true},{"id":"d6","name":"皮革方形手提包","cat":"配件","zone":"dark","price":2880,"isNew":false,"on":true},{"id":"y1","name":"鏡面銀短版背心","cat":"上衣","zone":"y2k","price":1180,"isNew":false,"on":true},{"id":"y2","name":"紫色鏡片墨鏡","cat":"配件","zone":"y2k","price":790,"isNew":false,"on":true,"sale":590},{"id":"y3","name":"尼龍降落傘長褲","cat":"下身","zone":"y2k","price":1580,"isNew":false,"on":true},{"id":"y4","name":"金屬扣厚底鞋","cat":"鞋履","zone":"y2k","price":2480,"isNew":false,"on":true},{"id":"y5","name":"漆皮飛行外套","cat":"外套","zone":"y2k","price":3480,"isNew":false,"on":true},{"id":"y6","name":"鏈條金屬腰包","cat":"配件","zone":"y2k","price":980,"isNew":false,"on":true},{"id":"m1","name":"羊毛混紡針織衫","cat":"上衣","zone":"minimal","price":1680,"isNew":false,"on":true},{"id":"m2","name":"燕麥色寬版長褲","cat":"下身","zone":"minimal","price":1380,"isNew":false,"on":true},{"id":"m3","name":"手作陶瓷馬克杯","cat":"生活","zone":"minimal","price":480,"isNew":false,"on":true},{"id":"m4","name":"亞麻開襟外套","cat":"外套","zone":"minimal","price":1980,"isNew":false,"on":true},{"id":"m5","name":"帆布懶人鞋","cat":"鞋履","zone":"minimal","price":1280,"isNew":false,"on":true},{"id":"m6","name":"麻質束口袋","cat":"配件","zone":"minimal","price":380,"isNew":false,"on":true}]}</script>
 <script>
 (function(){
   var PRISTINE_BODY = (function(h){ var i=h.indexOf('<title>'); return i>=0 ? h.slice(i) : h; })(document.body.innerHTML);
@@ -1381,15 +1380,35 @@ button:active:not(:disabled),.outline:active,.checkout:active{transform:scale(.9
   function inCart(id){for(var k in cart) if(k.split('|')[0]===id) return true; return false;}
   function nt(v,ph){return v==null ? 'NT$ ['+ph+']' : 'NT$ '+v.toLocaleString('en-US');}
   function label(id){var p=byId(id); if(p&&soldOut(p)) return '已售完'; if(p&&p.price==null) return '即將開賣'; return inCart(id) ? '已加入 ✓' : '加入購物車';}
-  var AFILL = {dark:['url(#aDarkG)','#6B6B6B'], y2k:['url(#aChrome)','#F5F3FF'], minimal:['url(#aLinen)','#A89A80']};
-  var CFILL = {'黑':['#1A1A1A','#5E5A52'],'白':['#FBF8F1','#A89A80']};
+
+  var GART = {
+    '上衣':{y:16,b:'M33 10C38 14 45 16 50 16C55 16 62 14 67 10L84 18C88 20 91 24 93 29L99 46L86 52L79 38L79 98C79 101 77 103 74 103L26 103C23 103 21 101 21 98L21 38L14 52L1 46L7 29C9 24 12 20 16 18Z',
+      d:'<path d="M33 10C38 18 45 21 50 21C55 21 62 18 67 10" stroke-width="2.4"/><path d="M21 38C22 30 20 24 16 18M79 38C78 30 80 24 84 18"/><path d="M31 58C35 74 31 88 34 101M69 52C65 70 70 86 66 101" opacity=".55"/><path d="M23 97H77M3 44L15 49M97 44L85 49" stroke-dasharray="1.6 1.6"/>'},
+    '外套':{y:2,b:'M34 6L44 4L50 22L56 4L66 6L82 13C87 15 90 20 91 26L97 92C97 95 95 96 92 96L86 96L81 44L81 112C81 114 79 116 77 116L23 116C21 116 19 114 19 112L19 44L14 96L8 96C5 96 3 95 3 92L9 26C10 20 13 15 18 13Z',
+      d:'<path d="M44 4L38 20L44 30L50 46L56 30L62 20L56 4" stroke-width="1.6"/><path d="M50 46V116"/><circle cx="54.5" cy="60" r="1.6"/><circle cx="54.5" cy="76" r="1.6"/><circle cx="54.5" cy="92" r="1.6"/><path d="M26 86H41M59 86H74" stroke-width="1.8"/><path d="M19 44C20 34 19 24 18 13M81 44C80 34 81 24 82 13M34 50C37 70 33 96 36 114" opacity=".5"/><path d="M21 111H79" stroke-dasharray="1.6 1.6"/>'},
+    '下身':{y:4,b:'M27 4L73 4L75 14L82 108C82 110 80 112 78 112L58 112C56 112 55 111 55 109L50 40L45 109C45 111 44 112 42 112L22 112C20 112 18 110 18 108L25 14Z',
+      d:'<path d="M25 14H75" stroke-width="1.8"/><path d="M50 14V36M28 16C31 24 34 26 37 26M72 16C69 24 66 26 63 26"/><path d="M37 22L32 110M63 22L68 110" opacity=".5"/><path d="M20 106H44M56 106H80" stroke-dasharray="1.6 1.6"/>'},
+    '鞋履':{y:24,b:'M12 70C12 60 16 52 22 50L40 48C46 47 50 40 52 30L66 30C68 44 70 52 78 58C88 64 96 68 96 80L96 88C96 91 94 92 91 92L14 92C11 92 9 90 10 87Z',
+      d:'<path d="M10 86H96" stroke-width="2.2"/><path d="M52 30C56 36 62 38 66 30" /><path d="M46 52L58 56M44 58L56 62M42 64L54 68" stroke-width="1.6"/><path d="M14 82H94" stroke-dasharray="1.6 1.6"/>'},
+    '配件':{y:6,b:'M18 44C18 40 21 38 24 38L76 38C79 38 82 40 82 44L88 104C88 108 85 110 82 110L18 110C15 110 12 108 12 104Z',
+      d:'<path d="M34 38C34 18 40 10 50 10C60 10 66 18 66 38" stroke-width="4" fill="none"/><path d="M18 44L82 44L80 66C66 72 34 72 20 66Z" stroke-width="1.4"/><rect x="46" y="64" width="8" height="8" rx="1.5" stroke-width="1.4"/><path d="M17 104H83" stroke-dasharray="1.6 1.6"/>'},
+    '生活':{y:6,b:'M24 30L70 30L68 104C68 108 65 110 61 110L33 110C29 110 26 108 26 104Z',
+      d:'<path d="M70 46C86 46 90 56 90 66C90 78 82 86 69 86" stroke-width="5" fill="none"/><path d="M24 30C34 35 60 35 70 30" stroke-width="1.6"/><path d="M34 40C33 62 34 86 36 104" opacity=".45"/>'}
+  };
+  var AFILL = {dark:['url(#aDarkG)','#050505','#4C4C4C'], y2k:['url(#aChrome)','#8E93A0','#6E7380'], minimal:['url(#aLinen)','#B5A584','#A08F70']};
+  var CFILL = {'黑':['#1A1A1A','#050505','#45423C'],'白':['#FBF8F1','#CFC6B4','#B9AE98']};
   function drawArt(p,color,wrap,fk){
     var z=AFILL[p.zone]?p.zone:'dark', c=color||(p.colors&&p.colors[0]), f=(c&&CFILL[c])||AFILL[z];
     var bg = z==='y2k' ? '<rect width="120" height="160" fill="url(#aY2kBg)"/><rect width="120" height="160" fill="url(#aGrid)"/><circle cx="60" cy="76" r="38" fill="#A855F7" opacity=".45" filter="url(#aBlur)"/>'
       : z==='minimal' ? '<rect width="120" height="160" fill="url(#aWaBg)"/>' : '<rect width="120" height="160" fill="url(#aDarkBg)"/>';
     return '<svg class="art" viewBox="0 0 120 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'+bg+
-      '<ellipse cx="60" cy="134" rx="36" ry="5" fill="#000" opacity="'+(z==='minimal'?'.12':'.55')+'"/>'+
-      '<g transform="translate(14 34) scale(.92)" fill="'+f[0]+'" stroke="'+f[1]+'" stroke-width="1.4" stroke-linejoin="round">'+(GPATH[p.cat]||GPATH['上衣'])+'</g>'+festExtra(p,wrap,fk)+'</svg>';
+      '<ellipse cx="60" cy="139" rx="40" ry="4.5" fill="#000" opacity="'+(z==='minimal'?'.14':'.6')+'" filter="url(#aBlur)"/>'+
+      (function(){ var g=GART[p.cat]||GART['上衣'];
+        return '<g transform="translate(10 '+(20+g.y)+')" stroke-linejoin="round" stroke-linecap="round">'+
+          '<path d="'+g.b+'" fill="'+f[0]+'" stroke="'+f[1]+'" stroke-width=".8"/>'+
+          '<path d="'+g.b+'" fill="url(#gSh)"/><path d="'+g.b+'" fill="url(#gTop)"/>'+
+          '<g fill="none" stroke="'+f[2]+'" stroke-width="1.1">'+g.d+'</g></g>'; })()+
+      (wrap ? festExtra(p,wrap,fk) : '')+'</svg>';
   }
   function festExtra(p,wrap,fk){ var fe=curFest(fk); return fe ? (fe.props?fe.props(p):'')+(wrap&&fe.wrap?fe.wrap(wrap):'') : '';
   }
@@ -1405,7 +1424,7 @@ button:active:not(:disabled),.outline:active,.checkout:active{transform:scale(.9
     $('heroCta').textContent = hr.cta || '逛新品'; $('heroCta').href = festList().length ? '#fest' : '#new';
     $('heroPromo').textContent = fs.promo||''; $('heroPromo').hidden = !fs.promo;
     $('notice').textContent = fillTok(hr.notice, true);
-    $('notice').hidden = !hr.notice;
+    $('notice').hidden = !hr.notice || /\[/.test($('notice').textContent);
     $('heroMark').textContent = t.mark; $('heroMark').hidden = !t.mark;
     applyFest();
   }
